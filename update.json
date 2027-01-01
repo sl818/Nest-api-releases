@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "version": "V0.48",
+  "channel": "stable",
+  "package_url": "https://cdn.jsdelivr.net/gh/sl818/Nest-api-releases@V0.48/packages/V0.48/nest-ledger-update.zip",
+  "sha256": "f983718d9a45358e368413f5c7709eebccb75da4cd58d68b598a2c49e7d741fd",
+  "size": 4116820,
+  "delete": [],
+  "announcement": null,
+  "signature": "711866c8d99a663307661e9321f6de11731e23f8effb0c65c466bbd0e5791352393df6f5530bed8316af2070af0beb7793b511b6cce6b5ca8ee875ed87828408"
+}
