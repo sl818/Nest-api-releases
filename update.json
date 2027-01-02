@@ -6,6 +6,11 @@
   "sha256": "575a01cb6a86db2e88c416ace0b93fa7590bb9ab6f1bacce5fba6466cc88558e",
   "size": 4125043,
   "delete": [],
-  "announcement": null,
-  "signature": "46f407646b0ed6156c1edd6c6f574fae7b52f53a39589885227c0728d0c4729558f7211a394accf9be3fe13789bcce4bd6b51dbf6de419b8752221c2e95b3e09"
+  "announcement": {
+    "id": "V0.50-20270102",
+    "level": "info",
+    "expires_at": "2027-02-01T09:02:42Z",
+    "text": "备份解密新增限流，连续输错导出密码 5 次锁定 900 秒。"
+  },
+  "signature": "b40d5f0b96d45d20af6a98ad3465771ea498350859a422da2c8c821bd086a06d65feb59ff8d7e012ed1a8ff662b825a3e3c572e592438411a111e06bb66ee207"
 }
