@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "V0.49",
+  "version": "V0.50",
   "channel": "stable",
-  "package_url": "https://cdn.jsdelivr.net/gh/sl818/Nest-api-releases@V0.49/packages/V0.49/nest-ledger-update.zip",
-  "sha256": "099c115452febff06d6cca73a2e3edd88019d86923fdbf5246a2b22ffd4a4355",
-  "size": 4124981,
+  "package_url": "https://cdn.jsdelivr.net/gh/sl818/Nest-api-releases@V0.50/packages/V0.50/nest-ledger-update.zip",
+  "sha256": "575a01cb6a86db2e88c416ace0b93fa7590bb9ab6f1bacce5fba6466cc88558e",
+  "size": 4125043,
   "delete": [],
   "announcement": null,
-  "signature": "8c115064c8307a74b55caad88af861942b295309f3120cd85c0d46ed8e56bddde810676f17850315a0e2920ae37a73841dc92012e6c063f93b575ec7bc93fb06"
+  "signature": "46f407646b0ed6156c1edd6c6f574fae7b52f53a39589885227c0728d0c4729558f7211a394accf9be3fe13789bcce4bd6b51dbf6de419b8752221c2e95b3e09"
 }
