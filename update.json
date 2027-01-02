@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "V0.51",
+  "version": "V0.52",
   "channel": "stable",
-  "package_url": "https://cdn.jsdelivr.net/gh/sl818/Nest-api-releases@V0.51/packages/V0.51/nest-ledger-update.zip",
-  "sha256": "c076b968c81dc313e69f1dfdefbdaf3edb9c6e95d344fd0c61e1f86851f0193b",
-  "size": 4127891,
+  "package_url": "https://cdn.jsdelivr.net/gh/sl818/Nest-api-releases@V0.52/packages/V0.52/nest-ledger-update.zip",
+  "sha256": "b08d4c81d3641f12f2cbae93175fa3773019789b398f63aa9aa6dcbca327076c",
+  "size": 4128634,
   "delete": [],
   "announcement": {
-    "id": "V0.51-20270102",
+    "id": "V0.52-20270102",
     "level": "info",
-    "expires_at": "2027-02-01T10:27:55Z",
-    "text": "审计日志新增 90 天自动清理；登录锁定、批量登录失败、导出备份与查看明文 Key 均实时推送告警，告警内容不含任何密码或密钥。"
+    "expires_at": "2027-02-01T11:42:12Z",
+    "text": "审计日志新增 90 天自动清理；登录锁定、批量登录失败、导出备份与查看明文 Key 均实时推送告警（需在通知设置里开启 Server酱或邮件渠道），告警内容不含任何密码或密钥。更新弹窗点「稍后再说」不再消失，刷新和重新登录都会提醒，直到升级完成。"
   },
-  "signature": "4f72708a5e534868f861b2a5adb7f3bf378fe55cbf0320cfa1fe152fd1c43764d9d36514246ab581559b23464d59ba0cea1433c446e1582c48ba76146f4dab06"
+  "signature": "f313739455802bb14ce30935c89676b5b795beb6e64e99ecb44b87975199ec295f3462d09a7765a2f960bc35e3ae67b8525a8149ea6e403275be69e62394a308"
 }
